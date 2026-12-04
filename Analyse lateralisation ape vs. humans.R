@@ -18,6 +18,12 @@ set.seed(42)
 
 dl= read.csv("./data lateralisation ape vs. humans.csv", header = T)
 
+### Transform what is imported as integer and character into factors for the model
+dl$id = as.factor(dl$id)
+dl$species = as.factor(dl$species)
+dl$STG.MTG = as.factor(dl$STG.MTG)
+
+
 #### Transformt the data to use beta model (so need to have data born between 0 and 1 with 0.5 coreesponding to no symetry)
 
 
