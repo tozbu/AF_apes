@@ -17,6 +17,12 @@ set.seed(42)
 # Expected file location relative to the repository root (or script working directory)
 d = read.csv("./data STG MTG strength.csv", header=T)
 
+### Transform what is imported as integer and character into factors for the model
+d$id = as.factor(d$id)
+d$species = as.factor(d$species)
+d$STG.MTG = as.factor(d$STG.MTG)
+
+
 ### Change the reference level to humans
 d$species = relevel(d$species,ref="human")
 
