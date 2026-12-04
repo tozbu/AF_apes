@@ -14,7 +14,7 @@ This repository contains two R scripts for analysing STG and MTG tract strength 
 ### Datasets (at repository root)
 
 * `data STG MTG strength.csv`
-* `data lateralisation ape vs. human.csv`
+* `data lateralisation ape vs. humans.csv`
 
 ## Required R Packages
 
