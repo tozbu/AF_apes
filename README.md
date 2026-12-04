@@ -1,5 +1,3 @@
-Markdown
-
 # AF_apes
 
 Analyses of STG and MTG tracts in all four great apes and humans.
