@@ -31,3 +31,19 @@ Install them in R with:
 
 ```r
 install.packages(c("brms", "emmeans", "dplyr", "tidybayes", "ggplot2", "bayesplot"))
+
+## References
+
+    Bürkner, P.-C. (2017). brms: An R package for Bayesian multilevel models using Stan. Journal of Statistical Software, 80(1), 1–28. https://doi.org/10.18637/jss.v080.i01
+
+    Bürkner, P.-C. (2018). Advanced Bayesian multilevel modeling with the R package brms. The R Journal, 10(1), 395–411. https://doi.org/10.32614/RJ-2018-017
+
+    Gabry, J., Simpson, D., Vehtari, A., Betancourt, M., & Masnick, A. (2019). Visualization in Bayesian workflow. Journal of the Royal Statistical Society Series A: Statistics in Society, 182(2), 389–402. https://doi.org/10.1111/rssa.12378
+
+    Kay, M. (2024). tidybayes: Tidy data and geoms for Bayesian models. R package. https://mjskay.github.io/tidybayes/
+
+    Lenth, R. V. (2024). emmeans: Estimated marginal means, aka least-squares means. R package. https://rvlenth.github.io/emmeans/
+
+    Wickham, H. (2016). ggplot2: Elegant graphics for data analysis. Springer-Verlag New York.
+
+    Wickham, H., François, R., Henry, L., Müller, K., & Vaughan, D. (2023). dplyr: A grammar of data manipulation. R package.
